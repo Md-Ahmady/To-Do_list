@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ede7e7;
+    display: flex;
+    justify-content: center;
+    padding-top: 150px;
+}
+
+.Main part{
+     background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    color: blue;
+}
+
+input-section{
+    color: blueviolet;
+}
+
+button{
+    color: rgb(95, 8, 255);
+    box-shadow: rgb(231, 8, 8);
+    border-radius: 2;
+    border-color: rebeccapurple ;
+}
